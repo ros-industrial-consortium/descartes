@@ -34,9 +34,6 @@ catkin_package(
     moveit_core
     rosconsole_bridge
     tf
-  DEPENDS
-    Boost
-    EIGEN3
 )
 
 ###########

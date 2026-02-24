@@ -38,9 +38,6 @@ catkin_package(
     descartes_core
     descartes_trajectory
     roscpp
-  DEPENDS
-    Boost
-    EIGEN3
 )
 
 ###########
