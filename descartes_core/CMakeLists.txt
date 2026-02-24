@@ -25,9 +25,6 @@ catkin_package(
   CATKIN_DEPENDS
     moveit_core
     roscpp
-  DEPENDS
-    Boost
-    EIGEN3
 )
 
 ###########
